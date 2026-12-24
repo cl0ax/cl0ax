@@ -8,6 +8,10 @@ Software engineer in Chicago (B.S. Computer Science + B.A. Business Administrati
 - **[NBA-Playoff-Database](https://github.com/cl0ax/NBA-Playoff-Database)** - web-scraping ETL pipeline that turns NBA playoff pages into a normalized MySQL database you can ask questions of.
 - **[TikTok-Trending-Scraper](https://github.com/cl0ax/TikTok-Trending-Scraper)** - Java + Selenium tool that collects trending-video data and prepares batch downloads.
 
+### Open source
+
+- **[Gui](https://github.com/brijr/gui)** - an open-source agent harness for design
+
 ### Also here
 
 - **[hyphae](https://github.com/cl0ax/hyphae)** - Claude Code plugin that weaves Obsidian notes into a knowledge graph
